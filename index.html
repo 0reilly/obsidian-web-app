@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Obsidian Web - Markdown Notes</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app-container">
+        <header class="sidebar">
+            <div class="sidebar-header">
+                <h1>📓 Obsidian Web</h1>
+                <button id="new-note-btn" class="btn-primary">+ New Note</button>
+            </div>
+            <div class="notes-list">
+                <div class="notes-header">
+                    <h3>Notes</h3>
+                    <span id="notes-count">0 notes</span>
+                </div>
+                <div id="notes-container" class="notes-container">
+                    <!-- Notes will be dynamically added here -->
+                </div>
+            </div>
+        </header>
+
+        <main class="editor-container">
+            <div class="editor-toolbar">
+                <div class="toolbar-left">
+                    <button id="save-btn" class="btn-secondary">💾 Save</button>
+                    <button id="preview-toggle" class="btn-secondary">👁️ Toggle Preview</button>
+                </div>
+                <div class="toolbar-right">
+                    <span id="word-count">0 words</span>
+                </div>
+            </div>
+
+            <div class="editor-content">
+                <textarea 
+                    id="markdown-editor" 
+                    placeholder="Start writing your markdown note..."
+                    spellcheck="false"
+                ></textarea>
+                <div id="preview-container" class="preview-container hidden">
+                    <!-- Markdown preview will be rendered here -->
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="assets/js/marked.min.js"></script>
+    <script src="assets/js/app.js"></script>
+</body>
+</html>
